@@ -82,4 +82,4 @@ Ambiguous handwriting resolved by cross-reference:
 Baseline:
 - **Skin 36 + 120 + Sweetness:** 192 unique for $199.97, 12 duplicates (120 vs Skin).
 - **Skin 36 + Basic 168:** the same 192 colors for $189.98.
-- **Skin 36 + Basic 216:** 240 unique for $239.98. That is the same as Skin + 168 + Mid-tone, for $9.99 less.
+- **Skin 36 + Basic 216:** 240 unique for $239.98. That is the same colors and price as Skin + 168 + Mid-tone (1¢ difference).
