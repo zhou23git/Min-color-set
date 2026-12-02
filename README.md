@@ -51,10 +51,10 @@ Prices are ohuhu.com regular prices (Dec 2026); Amazon prices vary.
 
 **+ Basic 120 ($149.98).** It adds more blue-greys and dark greys (BGY18–38, WG37, GG15/16), more pinks and violets, and dark blues. 12 colors repeat Skin 36, so you pay for dupes. Worth it if you draw a lot of landscapes or night scenes. Otherwise it's a diminishing return over the 72.
 
-**+ Basic 104 ($139.98).** It has more unique colors per dollar, but the 104 is the "complement" half:
-- Mostly very light pastels, muted earths and odd reds, plus 4 fluorescents.
-- No black, few saturated mid blues and greens.
-- Don't buy it as the only basic set; it's meant to go with the 120.
+**+ Basic 104 ($139.98).** On a closer look it covers every common hue family. It is not just a supplement.
+- **Has:** a near-black (WG38), bright yellows (Y17, Y19), bright oranges (YR015, YR213), reds (R016, R112, R212), magenta (RV310), strong blues (BV015, BV312, B015), purples (V013, V112) and plenty of browns.
+- **Weak spots:** no very dark navy, no bright grass green (its greens lean teal or olive) and few dark cool greys.
+- It leans light and muted overall.
 
 **Mid-tone 48 as a third set (Skin + Mid-tone + 72 = $159.97, 151 unique).** This is the best "step up" option because it has zero dupes. It fills in the middle values between the 72's lights and darks, which makes blending smoother. Pastel 48 is a poorer add-on, because it mostly duplicates lights the 72/104 already have.
 
