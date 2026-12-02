@@ -1,0 +1,76 @@
+Skin 36                  n= 36 $39.99
+Basic 48                 n= 48 $49.99
+Mid-tone 48              n= 48 $49.99
+Pastel 48 (Blossoming)   n= 48 $49.99
+Basic 72                 n= 72 $69.99
+Basic 104                n=104 $99.99
+Basic 120                n=120 $109.99
+
+Overlap with Skin 36:
+  Basic 48                 ['Y216', 'YR313', 'YR39', 'YR515']
+  Mid-tone 48              []
+  Pastel 48 (Blossoming)   ['YR33', 'YR47', 'YR57']
+  Basic 72                 ['Y216', 'YR17', 'YR313', 'YR39', 'YR515']
+  Basic 104                ['Y34', 'YR47', 'YR57']
+  Basic 120                ['E511', 'E515', 'R16', 'Y216', 'Y415', 'YR04', 'YR17', 'YR313', 'YR33', 'YR34', 'YR39', 'YR515']
+
+Pareto-optimal combos (no cheaper combo has >= as many unique colors):
+  $  39.99  unique= 36  dupes= 0  $/new=1.11  Skin 36
+  $  89.98  unique= 84  dupes= 0  $/new=1.07  Skin 36 + Mid-tone 48
+  $ 109.98  unique=103  dupes= 5  $/new=1.07  Skin 36 + Basic 72
+  $ 139.97  unique=129  dupes= 3  $/new=1.09  Skin 36 + Mid-tone 48 + Pastel 48 (Blossoming)
+  $ 139.98  unique=137  dupes= 3  $/new=1.02  Skin 36 + Basic 104
+  $ 149.98  unique=144  dupes=12  $/new=1.04  Skin 36 + Basic 120
+  $ 159.97  unique=151  dupes= 5  $/new=1.06  Skin 36 + Mid-tone 48 + Basic 72
+  $ 189.96  unique=165  dupes=15  $/new=1.15  Skin 36 + Basic 48 + Mid-tone 48 + Pastel 48 (Blossoming)
+  $ 189.97  unique=185  dupes= 3  $/new=1.03  Skin 36 + Mid-tone 48 + Basic 104
+  $ 199.97  unique=192  dupes=12  $/new=1.04  Skin 36 + Mid-tone 48 + Basic 120
+  $ 209.97  unique=204  dupes= 8  $/new=1.03  Skin 36 + Basic 72 + Basic 104
+  $ 239.96  unique=229  dupes= 7  $/new=1.05  Skin 36 + Basic 48 + Mid-tone 48 + Basic 104
+  $ 249.97  unique=245  dupes=15  $/new=1.02  Skin 36 + Basic 104 + Basic 120
+  $ 259.96  unique=252  dupes= 8  $/new=1.03  Skin 36 + Mid-tone 48 + Basic 72 + Basic 104
+  $ 299.96  unique=293  dupes=15  $/new=1.02  Skin 36 + Mid-tone 48 + Basic 104 + Basic 120
+
+All combos with Skin 36, by unique count:
+  293 unique  $ 299.96  dupes=15  Skin 36 + Mid-tone 48 + Basic 104 + Basic 120
+  252 unique  $ 259.96  dupes= 8  Skin 36 + Mid-tone 48 + Basic 72 + Basic 104
+  248 unique  $ 299.96  dupes=60  Skin 36 + Pastel 48 (Blossoming) + Basic 104 + Basic 120
+  245 unique  $ 249.97  dupes=15  Skin 36 + Basic 104 + Basic 120
+  245 unique  $ 299.96  dupes=63  Skin 36 + Basic 48 + Basic 104 + Basic 120
+  245 unique  $ 319.96  dupes=87  Skin 36 + Basic 72 + Basic 104 + Basic 120
+  229 unique  $ 239.96  dupes= 7  Skin 36 + Basic 48 + Mid-tone 48 + Basic 104
+  218 unique  $ 249.96  dupes=34  Skin 36 + Mid-tone 48 + Pastel 48 (Blossoming) + Basic 120
+  211 unique  $ 259.96  dupes=49  Skin 36 + Pastel 48 (Blossoming) + Basic 72 + Basic 104
+  207 unique  $ 239.96  dupes=29  Skin 36 + Mid-tone 48 + Pastel 48 (Blossoming) + Basic 104
+  204 unique  $ 209.97  dupes= 8  Skin 36 + Basic 72 + Basic 104
+  204 unique  $ 259.96  dupes=56  Skin 36 + Basic 48 + Basic 72 + Basic 104
+  195 unique  $ 239.96  dupes=41  Skin 36 + Basic 48 + Pastel 48 (Blossoming) + Basic 104
+  192 unique  $ 199.97  dupes=12  Skin 36 + Mid-tone 48 + Basic 120
+  192 unique  $ 249.96  dupes=60  Skin 36 + Basic 48 + Mid-tone 48 + Basic 120
+  192 unique  $ 269.96  dupes=84  Skin 36 + Mid-tone 48 + Basic 72 + Basic 120
+  185 unique  $ 189.97  dupes= 3  Skin 36 + Mid-tone 48 + Basic 104
+  181 unique  $ 189.97  dupes= 7  Skin 36 + Basic 48 + Basic 104
+  181 unique  $ 209.96  dupes=23  Skin 36 + Mid-tone 48 + Pastel 48 (Blossoming) + Basic 72
+  170 unique  $ 199.97  dupes=34  Skin 36 + Pastel 48 (Blossoming) + Basic 120
+  170 unique  $ 249.96  dupes=82  Skin 36 + Basic 48 + Pastel 48 (Blossoming) + Basic 120
+  170 unique  $ 269.96  dupes=106  Skin 36 + Pastel 48 (Blossoming) + Basic 72 + Basic 120
+  165 unique  $ 189.96  dupes=15  Skin 36 + Basic 48 + Mid-tone 48 + Pastel 48 (Blossoming)
+  159 unique  $ 189.97  dupes=29  Skin 36 + Pastel 48 (Blossoming) + Basic 104
+  151 unique  $ 159.97  dupes= 5  Skin 36 + Mid-tone 48 + Basic 72
+  151 unique  $ 209.96  dupes=53  Skin 36 + Basic 48 + Mid-tone 48 + Basic 72
+  144 unique  $ 149.98  dupes=12  Skin 36 + Basic 120
+  144 unique  $ 199.97  dupes=60  Skin 36 + Basic 48 + Basic 120
+  144 unique  $ 219.97  dupes=84  Skin 36 + Basic 72 + Basic 120
+  144 unique  $ 269.96  dupes=132  Skin 36 + Basic 48 + Basic 72 + Basic 120
+  137 unique  $ 139.98  dupes= 3  Skin 36 + Basic 104
+  133 unique  $ 159.97  dupes=23  Skin 36 + Pastel 48 (Blossoming) + Basic 72
+  133 unique  $ 209.96  dupes=71  Skin 36 + Basic 48 + Pastel 48 (Blossoming) + Basic 72
+  129 unique  $ 139.97  dupes= 3  Skin 36 + Mid-tone 48 + Pastel 48 (Blossoming)
+  128 unique  $ 139.97  dupes= 4  Skin 36 + Basic 48 + Mid-tone 48
+  117 unique  $ 139.97  dupes=15  Skin 36 + Basic 48 + Pastel 48 (Blossoming)
+  103 unique  $ 109.98  dupes= 5  Skin 36 + Basic 72
+  103 unique  $ 159.97  dupes=53  Skin 36 + Basic 48 + Basic 72
+   84 unique  $  89.98  dupes= 0  Skin 36 + Mid-tone 48
+   81 unique  $  89.98  dupes= 3  Skin 36 + Pastel 48 (Blossoming)
+   80 unique  $  89.98  dupes= 4  Skin 36 + Basic 48
+   36 unique  $  39.99  dupes= 0  Skin 36
