@@ -9,7 +9,6 @@ Prices are ohuhu.com regular prices (Dec 2026); Amazon prices vary.
 - **Mid-tone 48 shares nothing with any other set.** It is pure added value.
 - Pastel 48 (Blossoming) overlaps heavily with 104 (25 colors) and somewhat with 72/120.
 - Skin 36 overlaps: 120 → 12 dupes, 72 → 5, 48 → 4, Pastel/104 → 3, Mid-tone → 0.
-- Skin 36 + Mid-tone + 104 + 120 = 293 unique for $299.96. That is about the same as the 320 set ($299.99, sold out).
 
 ## Best combos by price (each line adds more unique colors than anything cheaper)
 | Price | Unique | Dupes | Combo |
@@ -67,7 +66,20 @@ Prices are ohuhu.com regular prices (Dec 2026); Amazon prices vary.
 - The 104 swatch card is handwritten. Uncertain reads: Y59, YR511, YR015, BG011.
 - Sets on ohuhu.com that weren't checked because their codes are only in images: Skin 24, Gray 36, Illustration 60, 96 Pastel, 168, 216. The 168 or 216 might beat these combos.
 
-## Update: Sweetness pastel
-- Added Pastel 48 (Sweetness) to `sets.json`, transcribed from its swatch. It shares no codes with any other set I have.
-- Ohuhu's nesting chart is **not** used. Only swatch-verified sets are in the analysis.
-- **Baseline (Skin 36 + 120 + Sweetness):** 192 unique colors for $199.97, with 12 duplicates (all from 120 vs Skin).
+## Update: Sweetness, 168 and 216 swatches
+Added Pastel 48 (Sweetness), Basic 168 and Basic 216, all transcribed from swatches.
+
+What the swatches show:
+- **168 = 120 + Sweetness, exactly.**
+- **216 = 168 + Mid-tone, exactly.**
+- 104 shares nothing with 168 or 216.
+- 20 of the 48 Blossoming colors are inside 168/216.
+
+Ambiguous handwriting resolved by cross-reference:
+- "BGY13" on the 168 card read as BGY15 (it's in the 120).
+- The 216 "YG11" matches the Mid-tone card.
+
+Baseline:
+- **Skin 36 + 120 + Sweetness:** 192 unique for $199.97, 12 duplicates (120 vs Skin).
+- **Skin 36 + Basic 168:** the same 192 colors for $189.98.
+- **Skin 36 + Basic 216:** 240 unique for $239.98. That is the same as Skin + 168 + Mid-tone, for $9.99 less.
