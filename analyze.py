@@ -1,10 +1,5 @@
 import json, itertools, re
 S = {k:v for k,v in json.load(open("sets.json")).items() if not k.startswith("_")}
-# Bundles derived from Ohuhu's nesting chart (verified: 120+104+Mid+Sweetness = exactly 320 distinct codes)
-c=lambda *ks: sorted(set().union(*[S[k]["colors"] for k in ks]))
-S["Basic 168"]={"price":149.99,"colors":c("Basic 120","Pastel 48 (Sweetness)")}
-S["Basic 216"]={"price":199.99,"colors":c("Basic 120","Pastel 48 (Sweetness)","Mid-tone 48")}
-S["Pastel 96"]={"price":94.99,"colors":c("Pastel 48 (Sweetness)","Pastel 48 (Blossoming)")}
 for k,v in S.items():
     c=v["colors"]; assert len(c)==len(set(c)), k
     print(f"{k:24s} n={len(c):3d} ${v['price']}")
