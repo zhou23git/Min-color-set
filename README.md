@@ -100,3 +100,25 @@ The real choice is which set to add on top of the 168: Mid-tone 48 or Basic 104.
 - **Downside of 168 + 104:** both Sweetness and the 104 lean light, so the palette is pastel-heavy.
 
 **Verdict:** Neither is missing a common color. The 216 is the complete, balanced palette. 168 + 104 adds variety (wines, earths, fluorescents, extra pastels) for $50 more, and you'd only feel the difference with a specific need like muted or moody palettes, neon, or a wider range of light skin tones.
+
+## Final comparison: Skin 36 + 168 vs + 104 vs + 72
+| | Price | Unique | Dupes w/ Skin | $/color |
+|---|---|---|---|---|
+| Skin 36 + Basic 168 | $189.98 | 192 | 12 | $0.99 |
+| Skin 36 + Basic 104 | $139.98 | 137 | 3 | $1.02 |
+| Skin 36 + Basic 72 | $109.98 | 103 | 5 | $1.07 |
+
+**Code-based grid** (`coverage.py`). Codes are read as hue family + saturation digit (0 = vivid) + value digits (higher = deeper). Ohuhu doesn't document this; it was inferred from the swatches. High numbers on vivid hues mean full strength, not dark (B015 is a bright cyan), so treat the grid as a rough guide.
+- Skin + 168: the only hole is very pale yellow-green.
+- Skin + 104: thin mid greens, few cool greys, no 120 black (WG38 is near-black).
+- Skin + 72: no pale red, pink or blue-green; few pastels.
+
+**Independent agent judgment (from swatch photos):**
+- **168:** nothing missing. Every hue has light/mid/dark (e.g. B03/B08/B415, G34/G36/G316). It has the best blacks, navies, wines and full grey families.
+- **104:** not missing anything outright, just *different*. Weaker on greens, cool greys and a true black; stronger on vivid colors and fluorescents.
+- **72:** clearly missing pale tints. Violet and yellow ramps have big jumps, and it is weak for pastel, lilac and blush subjects. Fine for bold, saturated styles.
+
+**Verdict:**
+- 168 is the most complete and the cheapest per color.
+- If budget matters, 104 beats 72: +$30 for +34 colors that barely overlap Skin.
+- 72 is the only one that is effectively missing something.
