@@ -83,3 +83,20 @@ Baseline:
 - **Skin 36 + 120 + Sweetness:** 192 unique for $199.97, 12 duplicates (120 vs Skin).
 - **Skin 36 + Basic 168:** the same 192 colors for $189.98.
 - **Skin 36 + Basic 216:** 240 unique for $239.98. That is the same colors and price as Skin + 168 + Mid-tone (1¢ difference).
+
+## Subjective: Skin 36 + 216 vs Skin 36 + 168 + 104
+| | Price | Unique | Dupes |
+|---|---|---|---|
+| Skin 36 + 216 (= 168 + Mid-tone) | $239.98 | 240 | 12 |
+| Skin 36 + 168 + 104 | $289.97 | 293 | 15 |
+
+The real choice is which set to add on top of the 168: Mid-tone 48 or Basic 104.
+- **The 168 is strong at the extremes and thin in the middle.** The 120 gives vivid colors and darks; Sweetness gives very pale tints. The gap is mid values and dusty/muted tones.
+- **Mid-tone fills exactly that gap.** It brings dusty browns (E19, E97, E211, E311), sage YG36, olive-ochre Y413, dusty mauve RV57, dusty blues (BV48, B311) and mid greys (CG28, BGY13, WG06, GG12). This gives smoother light→mid→dark blends, and the 216 ends up the more evenly balanced palette.
+- **The 104 covers most of Mid-tone's role with near-equivalents:**
+  - greige E06/E011, mauve-brown E914, olive YG215, ochre Y215, dusty rose R56, slate BV115, greys GG07/11/25
+  - It also adds what neither the 168 nor Mid-tone has: deep wines and maroons (R513, R612, R615), more earths, extra violets and blues, a warm near-black WG38, 4 fluorescents, and more light peaches (YR00, YR03, YR45, YR58) that extend skin tones.
+- **Only Mid-tone has:** strong mid blue-violets (BV013, BV28, V412), chartreuse YG112, bright leaf greens (YG610, YG611) and darker mid skin browns (E58, E610, E413, YR312). The 168 has close neighbours for most of these.
+- **Downside of 168 + 104:** both Sweetness and the 104 lean light, so the palette is pastel-heavy.
+
+**Verdict:** Neither is missing a common color. The 216 is the complete, balanced palette. 168 + 104 adds variety (wines, earths, fluorescents, extra pastels) for $50 more, and you'd only feel the difference with a specific need like muted or moody palettes, neon, or a wider range of light skin tones.
