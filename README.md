@@ -66,3 +66,10 @@ Prices are ohuhu.com regular prices (Dec 2026); Amazon prices vary.
 ## Caveats
 - The 104 swatch card is handwritten. Uncertain reads: Y59, YR511, YR015, BG011.
 - Sets on ohuhu.com that weren't checked because their codes are only in images: Skin 24, Gray 36, Illustration 60, 96 Pastel, 168, 216. The 168 or 216 might beat these combos.
+
+## Update: Sweetness pastel + Ohuhu nesting chart
+- Added Pastel 48 (Sweetness) to `sets.json`. It shares no codes with any other set I have.
+- Ohuhu's chart says 168 = 120 + Sweetness, 216 = 168 + Mid-tone, 320 = 216 + 104, and 96 Pastel = Sweetness + Blossoming.
+- The data checks out: 120 + Sweetness + Mid-tone + 104 gives exactly 320 distinct codes, and 21 Skin 36 colors fall outside the 320, as the chart says.
+- One mismatch: the chart says 2 Blossoming colors are outside the 320, but the data gives 3 (Y03, YR05, YR56). The likely cause is a misread on the handwritten 104 card ("Y05" may really be Y03).
+- **Baseline (Skin 36 + 120 + Sweetness):** 192 unique colors with 12 duplicates, all from 120 vs Skin. Buying it as Skin 36 + Basic 168 is the same 192 colors for $189.98 instead of $199.97.
